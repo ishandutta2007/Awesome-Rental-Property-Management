@@ -115,6 +115,9 @@ Whether you are an independent DIY landlord with a single-family duplex, a growi
 - **[ImmiQ](https://github.com/SuperLonci/ImmiQ)** [![GitHub_Stars](https://img.shields.io/github/stars/SuperLonci/ImmiQ?style=social&color=white)](https://github.com/SuperLonci/ImmiQ/stargazers)  
   🧾 Lightweight property and tenant management tool helping property owners monitor rental payments, manage lease files, and track maintenance issues.
 
+- **[Openfront Rental](https://github.com/openshiporg/openfront-rental)** [![GitHub_Stars](https://img.shields.io/github/stars/openshiporg/openfront-rental?style=social&color=white)](https://github.com/openshiporg/openfront-rental/stargazers) - MIT-licensed short-term accommodation management with listings, reservations, calendars, guest messages, and owner statements.
+
+
 ---
 
 ### 💡 Architectural Guidelines & Custom Stacks <a id="architectural-guidelines"></a>
